@@ -61,10 +61,10 @@
 
 ## 🚀 クイックスタート
 
-1. **[インフラ構成](Infrastructure-Configuration)** - システム全体のアーキテクチャを理解
-2. **[技術スタック](Technology-Stack)** - 使用技術の詳細を確認
-3. **[DynamoDB テーブル構成](DynamoDB-Tables)** - データモデルを把握
-4. **[機能詳細・使い方](Features-and-Usage)** - アプリケーションの機能を学習
+1. **[インフラ構成](https://github.com/pawn-4-git/ai-mon/wiki/Infrastructure%E2%80%90Configuration)** - システム全体のアーキテクチャを理解
+2. **[技術スタック](https://github.com/pawn-4-git/ai-mon/wiki/Technology%E2%80%90Stack)** - 使用技術の詳細を確認
+3. **[DynamoDB テーブル構成](https://github.com/pawn-4-git/ai-mon/wiki/DynamoDB%E2%80%90Tables)** - データモデルを把握
+4. **[機能詳細・使い方](https://github.com/pawn-4-git/ai-mon/wiki/Features%E2%80%90and%E2%80%90Usage)** - アプリケーションの機能を学習
 
 ---
 
