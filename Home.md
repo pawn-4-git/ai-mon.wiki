@@ -4,7 +4,7 @@
 
 ## 📋 目次
 
-### 🏗️ [インフラ構成](Infrastructure-Configuration)
+### 🏗️ [インフラ構成](https://github.com/pawn-4-git/ai-mon/wiki/Infrastructure%E2%80%90Configuration)
 - AWS サーバーレスアーキテクチャ
 - Lambda 関数一覧（30+ 関数）
 - API Gateway 設定
