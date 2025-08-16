@@ -10,27 +10,27 @@
 - API Gateway 設定
 - CloudFront 配信設定
 
-### 🛠️ [技術スタック](Technology-Stack)
+### 🛠️ [技術スタック](https://github.com/pawn-4-git/ai-mon/wiki/Technology%E2%80%90Stack)
 - フロントエンド技術
 - バックエンド技術
 - 開発・デプロイメント環境
 
-### 🗄️ [DynamoDB テーブル構成](DynamoDB-Tables)
+### 🗄️ [DynamoDB テーブル構成](https://github.com/pawn-4-git/ai-mon/wiki/DynamoDB%E2%80%90Tables)
 - 6つのテーブル詳細
 - スキーマ定義
 - インデックス設計
 
-### ⚡ [機能詳細・使い方](Features-and-Usage)
+### ⚡ [機能詳細・使い方](https://github.com/pawn-4-git/ai-mon/wiki/Features%E2%80%90and%E2%80%90Usage)
 - 8つの主要機能
 - ユーザー向け操作ガイド
 - 管理者機能
 
-### 🔌 [API リファレンス](API-Reference)
+### 🔌 [API リファレンス](https://github.com/pawn-4-git/ai-mon/wiki/API%E2%80%90Reference)
 - エンドポイント一覧
 - Lambda 関数マッピング
 - リクエスト・レスポンス仕様
 
-### 🚀 [デプロイメント・セットアップ](Deployment-Setup)
+### 🚀 [デプロイメント・セットアップ](https://github.com/pawn-4-git/ai-mon/wiki/Deployment%E2%80%90Setup)
 - インフラデプロイ手順
 - 開発環境構築
 - 設定ファイル説明
